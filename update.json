@@ -1,8 +1,8 @@
 {
   "mantenance_mode_message": "أهلاً بكم في نسخة ORO PLAY المعدلة بامتياز!",
-  "latestVersion": "1.0.0",
+  "latestVersion": "9.0.4",
   "url": "https://t.me/oro_play",
-  "force_update": 0,
+  "force_update": 1,
   "force_inappupdate": 0,
   "update_title": "تحديث جديد متوفر!",
   "releaseNotes": "تم إصلاح كافة المشاكل القديمة وإضافة ميزات جديدة."
